@@ -14,9 +14,9 @@ html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:"Archivo",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.55}
 a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 header{background:var(--soil);color:var(--soilfg)}
-.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;padding:16px 20px;max-width:1040px;margin:0 auto}
+.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;padding:16px 20px;max-width:1240px;margin:0 auto}
 .logo{display:flex;align-items:center;flex:0 1 500px;max-width:100%;text-decoration:none;color:inherit}.logo svg{width:100%;height:auto;display:block;overflow:visible}
 nav{display:flex;gap:18px;font-size:.9rem;flex-wrap:wrap}
 nav a{text-decoration:none;opacity:.85}
@@ -28,6 +28,10 @@ nav a:hover{opacity:1;text-decoration:underline}
 .hero p{max-width:52ch;margin:0 0 20px;color:#C3D0CE}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
 .hero svg{display:block;width:100%;height:auto;max-height:400px;background:linear-gradient(#1D2629 34%,#6C8A5B 34%,#6C8A5B 35.2%,#2A3436 35.2%)}
+@media (min-width:900px){.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:40px;padding:44px max(20px,calc((100vw - 1240px)/2 + 20px)) 52px}
+.hero .wrap{max-width:none;padding:0}
+.hero h1{max-width:none}
+.hero svg{max-height:none;border-radius:14px;overflow:hidden}}
 section{padding:52px 0}
 h2{font-size:clamp(1.5rem,4.5vw,2.1rem);line-height:1.15;margin:0 0 10px;font-weight:800}
 .lead{color:var(--muted);max-width:60ch;margin:0 0 28px}
@@ -190,6 +194,18 @@ if(getConsent()==='oui'){loadGA();}
 </div>
 </section>
 
+<section id="gains">
+<div class="wrap">
+<h2>Anticiper plutôt que démolir pour reconstruire.</h2>
+<p class="lead">Repérer et analyser les réseaux existants avant le chantier change le déroulement du projet.</p>
+<div class="cols">
+<div class="col"><h3>Gain de temps</h3><p>Moins d'arrêts et de reprises en cours de chantier.</p></div>
+<div class="col"><h3>Maîtrise des coûts</h3><p>Devis plus fiables, moins de surcoûts imprévus.</p></div>
+<div class="col"><h3>Moins de démolitions inutiles</h3><p>Les réseaux existants sont connus avant de concevoir ou de creuser.</p></div>
+</div>
+</div>
+</section>
+
 <section id="pourquoi" class="band">
 <div class="wrap">
 <h2>Un réseau d'évacuation nécessite un entretien.</h2>
@@ -211,18 +227,6 @@ if(getConsent()==='oui'){loadGA();}
 </div>
 <p class="lead" style="margin:22px 0 18px">Le bouchon revient ou sa cause est incertaine ? Je peux compléter par une inspection caméra afin de trouver l’origine du problème et agir avec précision pour les réparations.</p>
 <a class="btn" href="#contact">Demander un devis</a>
-</div>
-</section>
-
-<section id="gains">
-<div class="wrap">
-<h2>Anticiper plutôt que démolir pour reconstruire.</h2>
-<p class="lead">Repérer et analyser les réseaux existants avant le chantier change le déroulement du projet.</p>
-<div class="cols">
-<div class="col"><h3>Gain de temps</h3><p>Moins d'arrêts et de reprises en cours de chantier.</p></div>
-<div class="col"><h3>Maîtrise des coûts</h3><p>Devis plus fiables, moins de surcoûts imprévus.</p></div>
-<div class="col"><h3>Moins de démolitions inutiles</h3><p>Les réseaux existants sont connus avant de concevoir ou de creuser.</p></div>
-</div>
 </div>
 </section>
 
